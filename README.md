@@ -17,4 +17,5 @@ A Python data pipeline designed to standardize and process employee payroll data
 1. Clone this repository.
 2. Run the script:
    ```bash
+
    python main.py
